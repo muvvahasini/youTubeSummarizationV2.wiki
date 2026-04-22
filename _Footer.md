@@ -4,7 +4,7 @@
   <br>
   <a href="https://linkedin.com/in/hasini-muvva-dev">LinkedIn</a> • 
   <a href="https://github.com/muvvahasini">GitHub Projects</a> • 
-  [cite_start]<a href="mailto:muvvahasiniraghu313@gmail.com">Contact</a> 
+  <a href="mailto:muvvahasiniraghu313@gmail.com">Contact</a> 
 </p>
 
 <p align="center">
